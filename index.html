@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Home | XBDream Entertainment</title>
+  <meta name="description"
+    content="XBDream Entertainment - where galaxy silver, blackpink chic, and neon dreams collide.">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Poppins:wght@300;400;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="CSS/style.css" />
+</head>
+
+<body>
+  <div id="introOverlay" class="intro-overlay">
+    <div class="intro-box">
+      <h1>Welcome to XBDream Entertainment ✦</h1>
+      <form id="introForm">
+        <input id="introName" type="text" placeholder="Masukkan nama kamu..." required>
+        <button type="submit" class="btn">Masuk</button>
+      </form>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="XBDream Home">
+        <span class="brand-logo" aria-hidden="true">✦</span>
+        <span class="brand-name">XBDream Entertainment</span>
+      </a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation">
+        <span class="nav-bar"></span><span class="nav-bar"></span><span class="nav-bar"></span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a class="active" href="index.html">Home</a></li>
+          <li><a href="profile.html">Our Profile</a></li>
+          <li><a href="#artists">Artists</a></li>
+          <li><a href="#contact">Message Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">Welcome</p>
+          <h1 id="greeting-title">Hi, Kamu!</h1>
+          <p class="lead">Welcome to <span class="accent-pink">XBDream Entertainment</span> — where 
+            <span class="accent-silver">galaxy</span>, 
+            <span class="accent-pink">chic</span>, 
+            and <span class="accent-neon">neon dreams</span> collide ✨
+          </p>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true"></div>
+      </div>
+    </section>
+  </main>
+
+    <!-- ARTISTS -->
+    <section id="artists" class="section alt">
+      <div class="container">
+        <h2 class="section-title">Our Artists</h2>
+        <div class="artists-grid">
+          <article class="artist-card">
+            <div class="artist-cover"
+              style="background-image:url('assets/xoplanet.png');">
+            </div>
+            <h3>XO PLANET</h3>
+            <p>Concept: cosmic pop / choreography heavy <br>Rising star with cosmic vibes ✨</p>
+          </article>
+
+          <article class="artist-card">
+            <div class="artist-cover"
+              style="background-image:url('assets/pinkpulse.png');">
+            </div>
+            <h3>PINKPULSE</h3>
+            <p>Concept: pop-chic / strong visuals <br>Powerful vocals with pink chic 💖</p>
+          </article>
+
+          <article class="artist-card">
+            <div class="artist-cover"
+              style="background-image:url('assets/dreamboys.png');">
+            </div>
+            <h3>DREAMBOYS</h3>
+            <p>Concept: neon youth / energetic <br>Fresh energy with neon stage vibes 🌈</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT / MESSAGE US -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">Message Us / Apply as Trainee</h2>
+
+        <form id="contactForm" class="form-grid" novalidate>
+          <div class="field">
+            <label for="name">Nama <span class="req">*</span></label>
+            <input id="name" name="name" type="text" placeholder="Nama lengkap" required />
+            <p class="error" data-error-for="name"></p>
+          </div>
+
+          <div class="field">
+            <label for="email">Email <span class="req">*</span></label>
+            <input id="email" name="email" type="email" placeholder="namakamu@domain.com" required />
+            <p class="error" data-error-for="email"></p>
+          </div>
+
+          <div class="field">
+            <span class="label">Jenis Kelamin <span class="req">*</span></span>
+            <div class="radio-group">
+              <label class="radio-option">
+                <input type="radio" name="gender" value="Laki-laki" required />
+                <span>Laki-laki</span>
+              </label>
+              <label class="radio-option">
+                <input type="radio" name="gender" value="Perempuan" required />
+                <span>Perempuan</span>
+              </label>
+            </div>
+            <p class="error" data-error-for="gender"></p>
+          </div>
+
+
+          <div class="field">
+            <label for="phone">No. HP</label>
+            <input id="phone" name="phone" type="tel" placeholder="08xxxxxxxxxx" inputmode="numeric" />
+            <p class="error" data-error-for="phone"></p>
+          </div>
+
+          <div class="field full">
+            <label for="message">Pesan / Kenapa mau gabung? <span class="req">*</span></label>
+            <textarea id="message" name="message" rows="5" placeholder="Tulis pesan atau latar belakang singkat..."
+              required></textarea>
+            <p class="error" data-error-for="message"></p>
+          </div>
+
+          <div class="actions full">
+            <button class="btn" type="submit">Kirim</button>
+            <button class="btn btn-ghost" type="reset">Reset</button>
+          </div>
+        </form>
+
+        <div id="submissionResult" class="submission hidden" aria-live="polite">
+          <h3>Ringkasan Pengiriman</h3>
+          <dl class="summary">
+            <div>
+              <dt>Nama</dt>
+              <dd id="rName">-</dd>
+            </div>
+            <div>
+              <dt>Email</dt>
+              <dd id="rEmail">-</dd>
+            </div>
+            <div>
+              <dt>Jenis Kelamin</dt>
+              <dd id="rGender">-</dd>
+            </div>
+            <div>
+              <dt>No. HP</dt>
+              <dd id="rPhone">-</dd>
+            </div>
+            <div class="full">
+              <dt>Pesan</dt>
+              <dd id="rMessage">-</dd>
+            </div>
+          </dl>
+          <p class="note">Terima kasih! Tim XBDream akan meninjau pesan kamu.💫</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2025 XBDream Entertainment</p>
+      <p>Website Project by <strong>Maria Hana Gultom</strong></p>
+      <nav aria-label="Footer">
+        <a href="profile.html">Our Profile</a>
+        <a href="#artists">Artists</a>
+        <a href="#contact">Message Us</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- JS Exsternal -->
+  <script src="js\script.js" defer></script>
+</body>js\script.js
+
+</html>
